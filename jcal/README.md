@@ -1,0 +1,11 @@
+# DAPA supplementary experiments
+
+Run from the repository root with PowerShell. The default runner uses the local .venv_jcal environment. For a new environment use Python 3.13 and install jcal/requirements.txt. Data inputs are the existing data/processed/oulad cache and data/raw/kdd2015. Re-running replaces only the corresponding files under outputs/jcal.
+
+## Scope
+
+- kdd_audit checks typed resource joins per course, registration coverage, day 0 through 27 and input hashes. It does not certify data reuse permission.
+- e09 checks six settings with 100 draws each. The last uses AAA_2013J visits with synthetic identity constraints. Row order breaks ties. Graph bounds use maximum cardinality matching. Shared ranks use binary integer optimisation with zero relative gap. Exhaustive enumeration independently reconstructs resource labels. An incorrect or unproved optimum stops execution.
+- active_pilot uses 20 registrations and six original resources per mini-cohort, two simulated splits, balanced routing, three draws per presentation, and up to five queries. Zero visits are retained. The maximin policy uses the worse of the two certification totals, with their sum as tie-breaker. The co-visit and random policies receive identical feedback. This is exploratory.
+- oulad uses all 22 offerings and 56-day positive exposure, 25% splitting, three routing mechanisms, five nested disclosures, and three low-coverage fractions. Random routing is held fixed within offering and mechanism across 30 resource draws. Full disclosure includes singleton confirmation. Original is the existing limited comparison method with a vacuous cap. Marginal uses type constraints. Neither label denotes the exact joint solver. For point estimators, in_rate and out_rate are classification rates. Interpret cert_rate only for certification methods. Width fields describe the common information condition.
+- summary averages draws and offerings within module and weights seven modules equally. Percentile intervals for mean paired differences use 10,000 module resamples and are descriptive. Differences are first minus second. Wrong inclusions refer to the recorded resource reference. No teaching intervention is evaluated.

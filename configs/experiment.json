@@ -1,0 +1,47 @@
+{
+  "main_window": "56d",
+  "fixed_days": [
+    28,
+    42,
+    56
+  ],
+  "course_fractions": [
+    0.25,
+    0.4
+  ],
+  "split_rates": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "low_fractions": [
+    0.1,
+    0.2,
+    0.3
+  ],
+  "split_repeats": 30,
+  "bootstrap_repeats": 1000,
+  "seed": 202701,
+  "selection_seed": 202702,
+  "test_seed": 202703,
+  "e7_holdout_modules": 2,
+  "chunksize": 500000,
+  "mapping_levels": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "split_mechanisms": [
+    "balanced",
+    "stochastic"
+  ],
+  "holdout_mechanism": "day_routing",
+  "deployed_mapping": 0.5,
+  "joint_pairs": 36,
+  "validation_folds": [
+    "module",
+    "presentation"
+  ]
+}
